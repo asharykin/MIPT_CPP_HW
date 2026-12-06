@@ -67,6 +67,7 @@ private:
 class Circle final : public Shape
 {
 public:
+
     Circle(double radius) : m_radius(radius > 0.0 ? radius : 0.0) { }
 
     double perimeter() const override
